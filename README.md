@@ -1,0 +1,1 @@
+# kronos-registry-core1
